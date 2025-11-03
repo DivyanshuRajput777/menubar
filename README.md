@@ -3,4 +3,4 @@ This is menubar repository where we can explore multiple types of menu bar and c
 <br>
 author - DIVYANSHU RAJPUT
 <br>
-MENU BAR COLLECTION.
+ MENU BAR COLLECTION.
