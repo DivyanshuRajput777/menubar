@@ -4,4 +4,4 @@ This is menubar repository where we can explore multiple types of menu bar and c
 author - DIVYANSHU RAJPUT
 <br>
  MENU BAR COLLECTION.
- currently we are using html, css, javascript and react for the frontend process and other updates will be shared to yo according to the schedule. so stay tuned with us for latest updates.
+Currently, we are developing the Menu Bar Collection using HTML, CSS, JavaScript, and React for the frontend. Further updates and improvements will be shared according to our development schedule. Stay tuned for the latest updates!
